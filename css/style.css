@@ -1,0 +1,176 @@
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Tahoma;
+  }
+  
+  body {
+    font-family: Tahoma;
+    background-color:#FEFEEE;
+     
+  }
+  .header{
+    background-image: url("../images/zoo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+  }
+  
+  /* Style the header */
+  .header {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black; width: 50%; height: 305px; margin-left: 300px;
+  }
+.header1{
+  border: 1px solid black;
+   width:100%;
+   height: 390px; 
+   background-color: rgb(99, 23, 23);
+   
+}
+ /* style the navbar section */
+  ul {
+    list-style-type: none;
+    
+  }
+  
+  li {
+    display: inline;
+    
+  }
+
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+   
+  }
+  
+  li {
+    float: left;
+ 
+  }
+  
+  li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+  }
+  
+  li a:hover {
+    
+    font-style: italic;
+  }
+  .navbar{
+    margin-left: 360px;
+   
+   
+  }
+
+  /* Change color on hover */
+  .topnav a:hover {
+    background-color: #ddd;
+    color: black;
+  }
+  
+  /* Create two unequal columns that floats next to each other */
+   .column {
+    float: right;
+    padding: 10px;
+  } 
+  
+  /* Middle column */
+  .column.middle {
+    width: 50%;
+  }
+  
+  .btn{
+    padding: 5px 15px;
+    border-radius: 3px;
+    background-color:rgb(99, 23, 23); 
+    color: white;
+    cursor: pointer;
+  }
+  .container {
+    width: 40%;
+    height: 500px;
+    margin: auto;
+    padding: 10px;
+    font-family: Tahoma;
+    color:rgb(99, 23, 23); 
+  }
+  h3{
+    margin-bottom: 20px;
+  }
+  
+  .one {
+    width: 50%;
+    height: 420px;
+    background-color:#FEFEEE;
+    float: left;
+    
+  }
+  .lob-btn{
+    
+    background-image: url("../images/linesofbusiness.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    cursor: pointer;
+
+  }
+  
+  .vl
+  {
+      position:fixed;
+      top:0;
+      left:50%;
+      bottom:0; margin:0;
+      border:none;
+      border-right:solid 1px black;
+      z-index:-40;
+      margin-left: 30px;
+  }
+
+
+  .two {
+    margin-left: 60%;
+    height: 390px;
+    
+    background-color:#FEFEEE;
+  }
+
+  .thankyoupage{
+    margin-top: 20px;
+    color:rgb(99, 23, 23);
+    font-family:Tahoma;
+  
+  }
+  .thankyoupage p{
+    font-size: 15px;
+  
+  }
+  /* Style the footer */
+  .footer {
+    
+    color: white;
+    background-color: rgb(99, 23, 23);
+    height: 50px;
+    width: 100%;
+    
+    text-align: center;
+  }
+  .fb{
+    margin-top: 12px;
+    margin-left: 10%;
+    width: 16px;
+  }
